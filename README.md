@@ -2,7 +2,7 @@
 
 # HTML Components
 
-**Interactive reference library of HTML elements and Bootstrap components for learning and quick prototyping.**
+**A big visual cheat sheet of HTML tags and Bootstrap components, built back when memorizing every tag felt impossible.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://html-components-a.vercel.app/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
@@ -13,31 +13,25 @@
 
 ---
 
-## Overview
+## What is this?
 
-**HTML Components** is a compact, self-contained visual cheat sheet for exploring core HTML tags and Bootstrap UI building blocks side by side. Designed as a quick study aid for frontend beginners and rapid prototyping.
+A single-page reference of HTML elements and Bootstrap components side by side, useful when you're learning frontend or just blanking on tag syntax.
 
 **Live demo:** [html-components-a.vercel.app](https://html-components-a.vercel.app/)
 
-## Structure
+## Files
 
 ```text
 HTML-components/
-├── index.html   # Interactive catalog of HTML elements and Bootstrap components
-├── estilos.css  # Custom layout and presentation styles
+├── index.html   # The HTML & Bootstrap component catalog
+├── estilos.css  # Layout and presentation styles
 └── LICENSE      # CC0 1.0 Universal
 ```
 
-## Running Locally
+## Run it locally
 
-Zero build tools or dependencies required:
-
-```bash
-git clone https://github.com/Lott-Campuzano/HTML-components.git
-cd HTML-components
-# Open index.html directly in any browser
-```
+Clone it and open `index.html` in your browser. That's literally it.
 
 ## License
 
-Released under the [CC0 1.0 Universal](LICENSE) license.
+[CC0 1.0 Universal](LICENSE).
