@@ -53,6 +53,14 @@ Open `index.html` directly in your browser (or visit <https://html-components-a.
 
 <a id="español"></a>
 
+### Documentation & Help
+
+- **Full manual (Getting Started → Troubleshooting):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Interactive Help page:** <https://html-components-a.vercel.app/ayuda.html>
+- **Contact (only official channels):**
+  - Open a GitHub Issue: <https://github.com/Lott-Campuzano/HTML-components/issues/new>
+  - Email: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
+
 ## Español
 
 Una biblioteca de todos los comandos de HTML, un proyecto perfecto para estudiar componentes de Bootstrap y HTML.
@@ -93,3 +101,11 @@ Abre `index.html` directamente en tu navegador (o visita <https://html-component
 
 - Hecho por **Lott Campuzano** / [`arsite`](https://github.com/arsiteUwU).
 - Licencia **CC0 1.0 Universal** (ver [`LICENSE`](LICENSE)).
+
+### Documentación y Ayuda
+
+- **Manual completo (Getting Started → Problemas y soluciones):** [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md)
+- **Página de ayuda interactiva:** <https://html-components-a.vercel.app/ayuda.html>
+- **Contacto (únicos medios oficiales):**
+  - Abrir un Issue en GitHub: <https://github.com/Lott-Campuzano/HTML-components/issues/new>
+  - Correo electrónico: <mailto:lott-campuzano@proton.me> (`lott-campuzano@proton.me`)
