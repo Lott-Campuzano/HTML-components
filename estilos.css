@@ -1,10 +1,12 @@
 .category-card {
-    transition: transform 0.2s;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    border-color: rgba(33, 37, 41, 0.12);
     height: 100%;
 }
 
 .category-card:hover {
-    transform: translateY(-5px);
+    border-color: rgba(33, 37, 41, 0.28);
+    box-shadow: 0 6px 18px rgba(33, 37, 41, 0.06);
 }
 
 .element-btn {
@@ -16,9 +18,10 @@
     position: sticky;
     top: 10px;
     z-index: 1000;
-    background: white;
-    padding: 10px 0;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background: #ffffff;
+    padding: 10px 12px;
+    border: 1px solid rgba(33, 37, 41, 0.12);
+    border-radius: 8px;
 }
 
 pre {
@@ -34,4 +37,31 @@ pre {
 
 a{
     text-decoration: none;
+}
+
+.maker-footer {
+    max-width: 1140px;
+    margin: 3rem auto 0;
+    padding: 1.5rem 1rem 2.25rem;
+    border-top: 1px solid rgba(33, 37, 41, 0.1);
+    text-align: center;
+}
+
+.maker-footer p {
+    margin: 0;
+    font-size: 0.76rem;
+    letter-spacing: 0.08em;
+    color: rgba(33, 37, 41, 0.62);
+    font-weight: 400;
+}
+
+.maker-footer a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.maker-footer a:hover,
+.maker-footer a:focus-visible {
+    color: #212529;
 }
