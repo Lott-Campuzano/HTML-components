@@ -65,3 +65,24 @@ a{
 .maker-footer a:focus-visible {
     color: #212529;
 }
+.brand-mark {
+    width: 56px;
+    height: 56px;
+    display: block;
+    flex-shrink: 0;
+}
+
+@media (max-width: 576px) {
+    .brand-mark {
+        width: 44px;
+        height: 44px;
+    }
+    .element-btn {
+        min-height: 38px;
+        padding: 0.4rem 0.65rem;
+    }
+    .search-box {
+        top: 6px;
+        padding: 8px;
+    }
+}
