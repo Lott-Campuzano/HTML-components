@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.svg" width="96" height="96" alt="HTML-Components icon"></p>
+
 # HTML-Components
 
 [English](#english) · [Español](#español) · [Live Demo](https://html-components-a.vercel.app/)

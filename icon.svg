@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="HTML-components — Isometric Modular Tag Monolith">
+  <!-- Interlocking isometric architectural tag bricks forming a bold sculpted </> block with comic ink strokes -->
+  <!-- Corner drafting registration marks -->
+  <path d="M12 22V12h10M106 12h10v10M12 106v10h10M106 116h10v-10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square" opacity="0.45"/>
+
+  <!-- Left "<" Isometric Vermilion Brick -->
+  <g stroke="#111216" stroke-width="4" stroke-linejoin="round">
+    <!-- Depth shadow face -->
+    <polygon points="16,66 44,36 53,42 32,66 53,90 44,96" fill="#8E1520"/>
+    <!-- Front bright face (shifted up-left for chunky 3D slab) -->
+    <polygon points="11,62 40,32 51,41 30,62 51,83 40,92" fill="#DC2626"/>
+  </g>
+
+  <!-- Center "/" Isometric Ochre Gold Pillar (slanted structural beam) -->
+  <g stroke="#111216" stroke-width="4" stroke-linejoin="round">
+    <!-- Side depth extrusion -->
+    <polygon points="69,24 79,28 63,106 53,102" fill="#A67408"/>
+    <!-- Front face -->
+    <polygon points="64,20 75,24 58,102 47,98" fill="#F2B705"/>
+  </g>
+
+  <!-- Right ">" Isometric Cobalt Blue Brick -->
+  <g stroke="#111216" stroke-width="4" stroke-linejoin="round">
+    <!-- Depth extrusion -->
+    <polygon points="117,66 88,96 79,90 100,66 79,42 88,36" fill="#103368"/>
+    <!-- Front bright face -->
+    <polygon points="112,62 84,92 73,83 94,62 73,41 84,32" fill="#1D5CC6"/>
+  </g>
+
+  <!-- Modular pin rivet dots linking the 3 semantic blocks -->
+  <circle cx="40" cy="62" r="3.5" fill="#F6F5F1" stroke="#111216" stroke-width="2.2"/>
+  <circle cx="88" cy="62" r="3.5" fill="#F6F5F1" stroke="#111216" stroke-width="2.2"/>
+</svg>
